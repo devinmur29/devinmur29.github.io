@@ -49,6 +49,12 @@ education:
     location: "Buffalo, NY"
 
 awards:
+  - name: "Amazon Robotics Award"
+    description: "$10,000 for financial support of robotics-related research"
+    year: 2026
+  - name: "Best Demo Award"
+    description: 'TAICHI 2026, for "Prototype It, Prompt It, Play It: Crafting Functional Tactile Interactions in 10 Minutes"'
+    year: 2026
   - name: "UW ECE Research Showcase Best Demo"
     description: "Awarded by Apple, for the WiReSens Toolkit"
     year: 2026
@@ -118,6 +124,11 @@ teaching:
     dates: "2020,2021,2022"
 
 experience:
+  - organization: "Android XR, Google"
+    url: "https://www.google.com/"
+    role: "Student Researcher"
+    dates: "June 2026 – Sept. 2026"
+
   - organization: "The MathWorks"
     url: "https://www.mathworks.com/"
     role: "Quality Engineer"

@@ -22,19 +22,28 @@
 #let pubs_all = yaml("/_data/publications.yaml")
 
 // ── Helpers ───────────────────────────────────────────────────────────────
+#let purple = rgb("#a600ff")
+
 #let fmt-authors(authors) = {
   let parts = authors.map(a => {
-    let n = if a.at("me", default: false) { strong(a.name) } else { a.name }
-    if a.at("equal", default: false) { n + super[\*] } else { n }
+    let sup = ""
+    if a.at("equal", default: false) { sup += "*" }
+    if a.at("corresponding", default: false) { sup += "^" }
+    let n = if a.at("me", default: false) {
+      strong(a.name)
+    } else {
+      text(fill: luma(100))[#a.name]
+    }
+    if sup != "" { n + super[#sup] } else { n }
   })
   parts.join(", ")
 }
 
 #let section(title, body) = {
   v(0.9em)
-  text(size: 12pt, weight: "bold")[#upper(title)]
+  text(size: 12pt, weight: "bold", fill: purple)[#upper(title)]
   v(0.15em)
-  line(length: 100%, stroke: 0.4pt + luma(160))
+  line(length: 100%, stroke: 0.4pt + purple)
   v(0.4em)
   body
 }
@@ -88,16 +97,12 @@
   }
 ]
 
-// ── Peer-Reviewed Publications ────────────────────────────────────────────
-#section("Peer-Reviewed Publications")[
-  #text(size: 9pt, style: "italic")[\* indicates equal contribution]
-  #v(0.4em)
-
-  #let pubs = pubs_all
-  #let total = pubs.len()
-
-  #for (i, pub) in pubs.enumerate() {
-    let num = total - i
+// ── Publications ─────────────────────────────────────────────────────────
+// Each section is numbered independently: [1] = earliest … [N] = latest.
+#let render-pub-list(pubs) = {
+  let n = pubs.len()
+  for (i, pub) in pubs.enumerate() {
+    let num = n - i
     if i > 0 { v(0.6em) }
     [\[#num\] ]
     fmt-authors(pub.authors)
@@ -114,6 +119,21 @@
       text(size: 9pt)[★ #pub.note]
     }
   }
+}
+
+#let pubs_papers = pubs_all.filter(p => p.at("pub_type", default: "paper") != "poster")
+#let pubs_posters = pubs_all.filter(p => p.at("pub_type", default: "paper") == "poster")
+
+// ── Peer-Reviewed Publications ────────────────────────────────────────────
+#section("Peer-Reviewed Publications")[
+  #text(size: 9pt, style: "italic")[\* indicates equal contribution; \^ indicates co-corresponding authorship]
+  #v(0.4em)
+  #render-pub-list(pubs_papers)
+]
+
+// ── Posters, Demos, and Workshop Papers ───────────────────────────────────
+#section("Posters, Demos, and Workshop Papers")[
+  #render-pub-list(pubs_posters)
 ]
 
 // ── Awards, Grants, and Fellowships ──────────────────────────────────────

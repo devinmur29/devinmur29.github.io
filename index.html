@@ -141,6 +141,7 @@ templateEngineOverride: njk
                 {%- if author.me -%}<me>{%- endif -%}
                 {{- author.name -}}
                 {%- if author.equal -%}<sup>*</sup>{%- endif -%}
+                {%- if author.corresponding -%}<sup>^</sup>{%- endif -%}
                 {%- if author.me -%}</me>{%- endif -%}
                 {%- if author.url -%}</a>{%- endif -%}
                 {%- if not loop.last -%},{%- endif %}

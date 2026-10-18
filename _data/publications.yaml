@@ -4,6 +4,70 @@
 #   hidden: true  → omitted from the website, still appears in CV PDF
 #   note:         → short note shown in CV (e.g. "Best Paper Honorable Mention")
 
+- id: magnetoactive-textiles
+  title: "Machine-Knitted Magnetoactive Textiles for Wireless Charging, Biomechanical Sensing, and Haptic Feedback"
+  authors:
+    - name: "Devin Murphy"
+      me: true
+      equal: true
+    - name: "Sen Zhang"
+      equal: true
+    - name: "Justin Sun"
+      equal: true
+    - name: "Ghovindo Siadari"
+    - name: "Yuxuan Miao"
+    - name: "Weiye Xu"
+    - name: "Jungwon Choi"
+      corresponding: true
+    - name: "Yiyue Luo"
+      corresponding: true
+  venue: "Conditionally Accepted, npj Flexible Electronics"
+  year: 2026
+  hidden: true
+
+- id: forcespace
+  title: "ForceSpace: A Design Space for Forceful Hand-Object Interactions"
+  authors:
+    - name: "Devin Murphy"
+      me: true
+    - name: "Juliette Park"
+    - name: "Kai Wang"
+    - name: "Meichun Liu"
+    - name: "Akshay Gadre"
+      url: "https://www.akshaygadre.com/"
+    - name: "Yiyue Luo"
+      url: "https://yyueluo.com/"
+  venue: "In Submission"
+  year: 2026
+  hidden: true
+
+- id: sensys-mmwave-demo
+  title: "Demo Abstract: Unleashing the Potential of Distributed COTS mmWave Radar by Exploiting Cross-Device Channels"
+  authors:
+    - name: "Xinghua Sun"
+    - name: "Devin Murphy"
+      me: true
+    - name: "Akshay Gadre"
+      url: "https://www.akshaygadre.com/"
+  venue: "ACM/IEEE SenSys-Adjunct 2026"
+  pub_type: "poster"
+  year: 2026
+  doi: "10.1109/SenSys-Adjunct71932.2026.00025"
+  paper_url: "https://doi.org/10.1109/SenSys-Adjunct71932.2026.00025"
+  hidden: true
+  bibtex: |
+    @inproceedings{11574944,
+      author={Sun, Xinghua and Murphy, Devin and Gadre, Akshay},
+      booktitle={2026 ACM/IEEE International Conference on Embedded Artificial Intelligence and Sensing Systems - Posters and Demos (SenSys-Adjunct)},
+      title={Demo Abstract: Unleashing the Potential of Distributed COTS mmWave Radar by Exploiting Cross-Device Channels},
+      year={2026},
+      volume={},
+      number={},
+      pages={31-32},
+      keywords={Radar;Synchronization;Surfaces},
+      doi={10.1109/SenSys-Adjunct71932.2026.00025}
+    }
+
 - id: opentouch
   title: "OPENTOUCH: Bringing Full-Hand Touch to Real-World Interaction"
   authors:
@@ -28,7 +92,7 @@
     - name: "Antonio Torralba"
     - name: "Wojciech Matusik"
     - name: "Paul Pu Liang"
-  venue: "Preprint"
+  venue: "In Submission"
   year: 2025
   doi: "10.48550/arXiv.2512.16842"
   paper_url: "https://arxiv.org/abs/2512.16842"
@@ -107,6 +171,7 @@
       url: "https://cdfg.mit.edu/wojciech"
   venue: "ACM CHI EA 2025"
   venue_url: "https://chi2025.acm.org/"
+  pub_type: "poster"
   year: 2025
   doi: "10.1145/3706599.3720147"
   paper_url: "https://dl.acm.org/doi/10.1145/3706599.3720147"
@@ -149,6 +214,7 @@
       url: "https://pliang279.github.io/"
   venue: "ACM IUI Workshops 2025"
   venue_url: "https://pienso.com/events/mind-mixed-initiative-next-gen-design-iui-2025"
+  pub_type: "poster"
   year: 2025
   paper_url: "assets/calpal/calpal_mind_25.pdf"
   paper_download: true
@@ -157,5 +223,16 @@
   thumbnail: "assets/calpal/teaser.png"
   hidden: false
 
-
+- id: taichi-prototype-prompt-play
+  title: "Prototype It, Prompt It, Play It: Crafting Functional Tactile Interactions in 10 Minutes"
+  authors:
+    - name: "Meichun Liu"
+    - name: "Devin Murphy"
+      me: true
+    - name: "Yiyue Luo"
+  venue: "TAICHI 2026 (The 12th Annual Conference of Taiwan Association of Computer-Human Interaction)"
+  pub_type: "poster"
+  year: 2026
+  note: "Best Demo Award"
+  hidden: true
 
