@@ -90,7 +90,7 @@ templateEngineOverride: njk
       </div>
       <div class="row section-item">
         <div class="col col-wrapper">
-          Hello! I'm a first year Ph.D student at University of Washington ECE, advised by
+          Hello! I'm a second-year Ph.D student at University of Washington ECE, advised by
           Prof. <a href="https://yyueluo.com/">Yiyue Luo</a> and Prof. <a href="https://www.akshaygadre.com/">Akshay Gadre</a>.
           Previously, I completed my Bachelor's and Master's degrees at <a href="https://www.eecs.mit.edu/">MIT EECS</a> advised by Prof. <a href="https://cdfg.mit.edu/wojciech">Wojciech Matusik</a>
           in CSAIL and Prof. <a href="https://pliang279.github.io/">Paul Pu Liang</a> at the Media Lab.
@@ -189,13 +189,50 @@ templateEngineOverride: njk
           <div class="section-title"><a data-bs-toggle="collapse" href="#more-projects" id="more-trigger" title="Load Projects">More Projects</a></div>
         </div>
         <div class="col-md section-sub col-wrapper">
-          Projects from Undergrad Research and Coursework
+          Research, Coursework, and Creative Projects
         </div>
       </div>
     </div>
 
     <div class="collapse" id="more-projects">
       <div class="sec-wrapper pub-wrapper" id="projects">
+
+        {% for calpal in publications %}
+        {% if calpal.id == "calpal" %}
+        <div class="section-item">
+          <div class="row align-items-center">
+            <div class="col-xs-12 col-md-auto col-wrapper">
+              <div class="figure">
+                <img src="{{ calpal.thumbnail }}" alt="[{{ calpal.id }}]">
+              </div>
+            </div>
+            <div class="col-xs-12 col-md col-wrapper">
+              <div class="title">
+                <a href="{{ calpal.paper_url }}" download>{{ calpal.title }}</a>
+              </div>
+              <div class="authors">
+                {%- for author in calpal.authors -%}
+                  {%- if author.url -%}<a href="{{ author.url }}">{%- endif -%}
+                  {%- if author.me -%}<me>{%- endif -%}
+                  {{- author.name -}}
+                  {%- if author.equal -%}<sup>*</sup>{%- endif -%}
+                  {%- if author.me -%}</me>{%- endif -%}
+                  {%- if author.url -%}</a>{%- endif -%}
+                  {%- if not loop.last -%},{%- endif %}
+                {%- endfor %}
+              </div>
+              <div class="link">
+                <span class="venue"><a href="{{ calpal.venue_url }}">{{ calpal.venue }}</a></span> /
+                <a href="{{ calpal.paper_url }}" download>Paper</a> /
+                <a href="{{ calpal.code_url }}">Code</a> /
+                <a href="{{ calpal.video_url }}">Video</a>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        {% endif %}
+        {% endfor %}
 
         <!-- begin -->
         <div class="section-item">

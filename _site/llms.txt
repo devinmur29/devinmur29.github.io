@@ -11,10 +11,10 @@
 
 ## Research
 
+- [Machine-knitted magnetoactive textiles for wireless charging, biomechanical sensing, and haptic feedback](https://doi.org/10.1038/s41528-026-00663-0): Devin Murphy, Sen Zhang, Justin Yuhang Sun, Ghovindo Siadari, Yuxuan Miao, Weiye Xu, Jungwon Choi, Yiyue Luo. npj Flexible Electronics, 2026.
 - [OPENTOUCH: Bringing Full-Hand Touch to Real-World Interaction](https://arxiv.org/abs/2512.16842): Yuxin Ray Song, Jinzhou Li, Rao Fu, Devin Murphy, Rishi Shiv, Yaqi Li, Haoyu Xiong, Crystal E. Owens, Yilun Du, Yiyue Luo, Xianyi Cheng, Antonio Torralba, Wojciech Matusik, Paul Pu Liang. In Submission, 2025.
 - [WiReSens Toolkit: An Open-Source Platform Towards Accessible Wireless Tactile Sensing](https://arxiv.org/abs/2412.00247): Devin Murphy, Junyi Zhu, Akshay Gadre, Antonio Torralba, Paul Pu Liang, Wojciech Matusik, Yiyue Luo. ACM TEI 2026, 2026.
 - [Fits Like a Flex-Glove: Automatic Design of Personalized FPCB-Based Tactile Sensing Gloves](https://dl.acm.org/doi/10.1145/3706599.3720147): Devin Murphy, Yichen Li, Crystal Owens, Layla Stanton, Young Joong Lee, Paul Pu Liang, Yiyue Luo, Antonio Torralba, Wojciech Matusik. ACM CHI EA 2025, 2025.
-- CalPal: An Intelligent Multimodal Digital Wall Calendar: Devin Murphy, Jenny Moralejo, Paul Pu Liang. ACM IUI Workshops 2025, 2025.
 
 ## Blogs
 

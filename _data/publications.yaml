@@ -5,14 +5,14 @@
 #   note:         → short note shown in CV (e.g. "Best Paper Honorable Mention")
 
 - id: magnetoactive-textiles
-  title: "Machine-Knitted Magnetoactive Textiles for Wireless Charging, Biomechanical Sensing, and Haptic Feedback"
+  title: "Machine-knitted magnetoactive textiles for wireless charging, biomechanical sensing, and haptic feedback"
   authors:
     - name: "Devin Murphy"
       me: true
       equal: true
     - name: "Sen Zhang"
       equal: true
-    - name: "Justin Sun"
+    - name: "Justin Yuhang Sun"
       equal: true
     - name: "Ghovindo Siadari"
     - name: "Yuxuan Miao"
@@ -21,9 +21,24 @@
       corresponding: true
     - name: "Yiyue Luo"
       corresponding: true
-  venue: "Conditionally Accepted, npj Flexible Electronics"
+  venue: "npj Flexible Electronics"
   year: 2026
-  hidden: true
+  doi: "10.1038/s41528-026-00663-0"
+  paper_url: "https://doi.org/10.1038/s41528-026-00663-0"
+  thumbnail: "assets/magneto/magneto.gif"
+  bibtex: |
+    @article{MurphyZhangSunMagnetoactive2026,
+      author = {Murphy, Devin and Zhang, Sen and Sun, Justin Yuhang and Siadari, Ghovindo and Miao, Yuxuan and Xu, Weiye and Choi, Jungwon and Luo, Yiyue},
+      title = {Machine-knitted magnetoactive textiles for wireless charging, biomechanical sensing, and haptic feedback},
+      journal = {npj Flexible Electronics},
+      year = {2026},
+      month = oct,
+      issn = {2397-4621},
+      doi = {10.1038/s41528-026-00663-0},
+      url = {https://doi.org/10.1038/s41528-026-00663-0},
+      note = {Devin Murphy, Sen Zhang, and Justin Yuhang Sun contributed equally}
+    }
+  hidden: false
 
 - id: forcespace
   title: "ForceSpace: A Design Space for Forceful Hand-Object Interactions"
@@ -221,7 +236,7 @@
   code_url: "https://github.com/jmortan/CalPal"
   video_url: "https://vimeo.com/1052472705"
   thumbnail: "assets/calpal/teaser.png"
-  hidden: false
+  hidden: true
 
 - id: taichi-prototype-prompt-play
   title: "Prototype It, Prompt It, Play It: Crafting Functional Tactile Interactions in 10 Minutes"
