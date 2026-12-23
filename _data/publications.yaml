@@ -52,8 +52,38 @@
       url: "https://www.akshaygadre.com/"
     - name: "Yiyue Luo"
       url: "https://yyueluo.com/"
-  venue: "In Submission"
+  venue: "To Appear, CHI 2027"
+  year: 2027
+  hidden: true
+
+- id: knitid
+  title: "KnitID: Machine-Knitted RFID Antennas for Battery-Free Authentication, Localization and Interaction"
+  authors:
+    - name: "Weiye Xu"
+    - name: "Yue Xu"
+    - name: "Devin Murphy"
+      me: true
+    - name: "Sen Zhang"
+    - name: "Te-Yen Wu"
+    - name: "Yiyue Luo"
+  venue: "ACM UIST 2026"
+  pub_type: "poster"
   year: 2026
+  doi: "10.1145/3830397.3841804"
+  paper_url: "https://doi.org/10.1145/3830397.3841804"
+  hidden: true
+
+- id: taichi-prototype-prompt-play
+  title: "Prototype It, Prompt It, Play It: Crafting Functional Tactile Interactions in 10 Minutes"
+  authors:
+    - name: "Meichun Liu"
+    - name: "Devin Murphy"
+      me: true
+    - name: "Yiyue Luo"
+  venue: "TAICHI 2026 (The 12th Annual Conference of Taiwan Association of Computer-Human Interaction)"
+  pub_type: "poster"
+  year: 2026
+  note: "Best Demo Award"
   hidden: true
 
 - id: sensys-mmwave-demo
@@ -237,17 +267,3 @@
   video_url: "https://vimeo.com/1052472705"
   thumbnail: "assets/calpal/teaser.png"
   hidden: true
-
-- id: taichi-prototype-prompt-play
-  title: "Prototype It, Prompt It, Play It: Crafting Functional Tactile Interactions in 10 Minutes"
-  authors:
-    - name: "Meichun Liu"
-    - name: "Devin Murphy"
-      me: true
-    - name: "Yiyue Luo"
-  venue: "TAICHI 2026 (The 12th Annual Conference of Taiwan Association of Computer-Human Interaction)"
-  pub_type: "poster"
-  year: 2026
-  note: "Best Demo Award"
-  hidden: true
-

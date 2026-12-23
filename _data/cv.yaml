@@ -92,10 +92,12 @@ service:
         - year: 2025
         - year: 2026
           outstanding: true
+        - year: 2027
     - venue: "ACM UIST Papers"
       years:
         - year: 2025
           outstanding: true
+        - year: 2026
     - venue: "ACM DIS Papers"
       years:
         - year: 2026
@@ -166,6 +168,8 @@ press:
     outlet: "UW News"
     url: "https://www.washington.edu/news/2026/01/27/smart-glove-electronic-touch-pressure-sensor-engineeering-soft-robotics/"
     date: "January 2026"
+    note: "Named one of UW's six top research stories of 2026"
+    note_url: "https://discover.uw.edu/v/MTMxLUFRTy0yMjUAAAGl-vHh4ppIPRBha-IBknng-fj03awm21wObAmAFGBMb-5wN0ejVOJf2x8i_duo9hqdr4hKdvo="
   - title: "Affordable Smart Gloves Bring Tactile Sensing to the Masses"
     outlet: "Hackster.io"
     url: "https://www.hackster.io/news/affordable-smart-gloves-bring-tactile-sensing-to-the-masses-1ca01933ea3b"

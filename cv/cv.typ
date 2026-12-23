@@ -108,7 +108,10 @@
     fmt-authors(pub.authors)
     [. ]
     pub.title
-    [. In ]
+    [. ]
+    if not pub.venue.starts-with("To Appear") and pub.venue != "In Submission" {
+      [In ]
+    }
     emph(pub.venue)
     if pub.at("doi", default: none) != none {
       [ ]
@@ -266,6 +269,10 @@
         columns: (1fr, auto),
         [
           #if item.at("url", default: none) != none { strong(link(item.url, item.outlet)) } else { strong(item.outlet) }, #item.title
+          #if "note" in item {
+            linebreak()
+            text(size: 9pt, style: "italic", link(item.note_url, item.note))
+          }
         ],
         text(size: 9.5pt)[#item.date],
       )
